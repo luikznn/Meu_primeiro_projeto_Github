@@ -1,3 +1,2 @@
-mensagem = "Hello World!"
-
-print(mensagem)
+mensagem = "Hello, World"
+print (mensagem)
